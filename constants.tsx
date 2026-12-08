@@ -33,7 +33,8 @@ import {
   Video,
   Code,
   CalendarDays,
-  ClipboardCheck
+  ClipboardCheck,
+  Calculator
 } from 'lucide-react';
 import { Category } from './types';
 
@@ -158,6 +159,16 @@ export const APP_CATEGORIES: Category[] = [
         icon: <ClipboardCheck className="w-8 h-8" />,
         color: 'bg-emerald-600',
         description: 'HỆ THỐNG KIỂM TRA ONLINE CHO HS & GV CÓ LƯU LẠI DỮ LIỆU BÀI LÀM LÊN GOOGLE SHEET GIÚP QUẢN LÝ VÀ TRA CỨU KHI CẦN .',
+        isNew: true,
+        buttonLabel: 'Đăng nhập',
+        secondaryLabel: 'Hướng dẫn'
+      },
+      {
+        id: 'tinh-phu-troi-tt99',
+        title: 'HỆ THỐNG KÊ KHAI - TÍNH PHỤ TRỘI - HÒA NHẬP THEO TT99',
+        icon: <Calculator className="w-8 h-8" />,
+        color: 'bg-cyan-600',
+        description: 'HỆ THỐNG HỖ TRỢ GIÁO VIÊN VÀ NHÀ TRƯỜNG KÊ KHAI TIẾT DẠY, TÍNH GIỜ PHỤ TRỘI VÀ CHẾ ĐỘ HÒA NHẬP CHUẨN THÔNG TƯ 99.',
         isNew: true,
         buttonLabel: 'Đăng nhập',
         secondaryLabel: 'Hướng dẫn'

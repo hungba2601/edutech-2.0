@@ -59,6 +59,7 @@ import { GiaSuTinHocModal } from './components/GiaSuTinHocModal';
 import { XepTkbProModal } from './components/XepTkbProModal';
 import { ExcelKPIModal } from './components/ExcelKPIModal';
 import { OnlineExamModal } from './components/OnlineExamModal';
+import { TinhPhuTroiModal } from './components/TinhPhuTroiModal';
 
 import { NotificationModal } from './components/NotificationModal';
 import { BackgroundMusic } from './components/BackgroundMusic';
@@ -208,6 +209,7 @@ const App: React.FC = () => {
   const [isXepTkbProModalOpen, setIsXepTkbProModalOpen] = useState(false);
   const [isExcelKPIModalOpen, setIsExcelKPIModalOpen] = useState(false);
   const [isOnlineExamModalOpen, setIsOnlineExamModalOpen] = useState(false);
+  const [isTinhPhuTroiModalOpen, setIsTinhPhuTroiModalOpen] = useState(false);
 
   const [isNotificationModalOpen, setIsNotificationModalOpen] = useState(false);
   const [notificationText, setNotificationText] = useState("");
@@ -311,6 +313,7 @@ const App: React.FC = () => {
     setIsXepTkbProModalOpen(false);
     setIsExcelKPIModalOpen(false);
     setIsOnlineExamModalOpen(false);
+    setIsTinhPhuTroiModalOpen(false);
 
     setIsNotificationModalOpen(false);
   };
@@ -437,6 +440,8 @@ const App: React.FC = () => {
       setIsExcelKPIModalOpen(true);
     } else if (id === 'online-exam-system') {
       setIsOnlineExamModalOpen(true);
+    } else if (id === 'tinh-phu-troi-tt99') {
+      setIsTinhPhuTroiModalOpen(true);
     }
   };
 
@@ -497,7 +502,8 @@ const App: React.FC = () => {
       'gia-su-tin-hoc-thcs': 'https://giasu-tinhoc-ai.vercel.app/',
       'xep-tkb-pro-2': 'https://tkbpro20.vercel.app/',
       'tao-mau-excel-kpi': 'https://kpi-nph.vercel.app/',
-      'online-exam-system': 'https://edutest-nph.vercel.app/'
+      'online-exam-system': 'https://edutest-nph.vercel.app/',
+      'tinh-phu-troi-tt99': 'https://tinhphutroi.vercel.app/'
     };
 
     if (links[id]) {
@@ -1560,6 +1566,11 @@ const App: React.FC = () => {
         onClose={() => setIsOnlineExamModalOpen(false)}
         onLogin={() => handleLoginAction('online-exam-system')}
         videoUrl={getVideoUrl('online-exam-system')}
+      />
+      <TinhPhuTroiModal
+        isOpen={isTinhPhuTroiModalOpen}
+        onClose={() => setIsTinhPhuTroiModalOpen(false)}
+        onLogin={() => handleLoginAction('tinh-phu-troi-tt99')}
       />
 
       <NotificationModal

@@ -19,7 +19,6 @@ import { LearningAssistantModal } from './components/LearningAssistantModal';
 import { AIVirtualAssistantModal } from './components/AIVirtualAssistantModal';
 import { TextToSpeechModal } from './components/TextToSpeechModal';
 import { SlideAssistantModal } from './components/SlideAssistantModal';
-import { DesignPictureModal } from './components/DesignPictureModal';
 import { HWSolverModal } from './components/HWSolverModal';
 import { GoogleScriptModal } from './components/GoogleScriptModal';
 import { ATHDModal } from './components/ATHDModal';
@@ -170,7 +169,6 @@ const App: React.FC = () => {
   const [isAIVirtualAssistantModalOpen, setIsAIVirtualAssistantModalOpen] = useState(false);
   const [isTextToSpeechModalOpen, setIsTextToSpeechModalOpen] = useState(false);
   const [isSlideAssistantModalOpen, setIsSlideAssistantModalOpen] = useState(false);
-  const [isDesignPictureModalOpen, setIsDesignPictureModalOpen] = useState(false);
   const [isHWSolverModalOpen, setIsHWSolverModalOpen] = useState(false);
   const [isGoogleScriptModalOpen, setIsGoogleScriptModalOpen] = useState(false);
   const [isATHDModalOpen, setIsATHDModalOpen] = useState(false);
@@ -276,7 +274,6 @@ const App: React.FC = () => {
     setIsAIVirtualAssistantModalOpen(false);
     setIsTextToSpeechModalOpen(false);
     setIsSlideAssistantModalOpen(false);
-    setIsDesignPictureModalOpen(false);
     setIsHWSolverModalOpen(false);
     setIsGoogleScriptModalOpen(false);
     setIsGVGModalOpen(false);
@@ -354,8 +351,6 @@ const App: React.FC = () => {
       setIsWordToKatexModalOpen(true);
     } else if (id === 'slide-assistant') {
       setIsSlideAssistantModalOpen(true);
-    } else if (id === 'design-picture-studio') {
-      setIsDesignPictureModalOpen(true);
     } else if (id === 'hw-solver') {
       setIsHWSolverModalOpen(true);
     } else if (id === 'extension-youtube') {
@@ -373,8 +368,6 @@ const App: React.FC = () => {
       trackAppVisit(title);
       setAppCounts(prev => ({ ...prev, [title]: (prev[title] || 0) + 1 }));
       window.open('https://youtu.be/HXzWU4hLqPk?si=6FqC2vuj__bwlnr9', '_blank');
-    } else if (id === 'try-on-studio') {
-      handleLoginAction(id);
     } else if (id === 'athd-app') {
       setIsATHDModalOpen(true);
     } else if (id === 'crypto-prediction-mobile') {
@@ -464,8 +457,6 @@ const App: React.FC = () => {
       'text-to-speech': 'https://text-to-speech-nph.vercel.app/',
       'word-to-katex': 'https://latex-to-katex.vercel.app/',
       'slide-assistant': 'https://trolytaoslide.vercel.app/',
-      'design-picture-studio': 'https://ai.studio/apps/90d6be23-2467-4620-9f77-931f78d92b02?fullscreenApplet=true',
-      'try-on-studio': 'https://ai.studio/apps/cbca1e41-1304-4e4c-add8-0ce1499baf21?fullscreenApplet=true',
       'extension-youtube': 'https://drive.google.com/drive/folders/19aoNGccugBcbTxo59AcBJJ3qKz1SOsak?usp=sharing',
       'extension-excel': 'https://drive.google.com/drive/folders/1cy8h5RCXYD-PYsyLqNaWrBHU4cEwZ__h?usp=sharing',
       'hw-solver': 'https://drive.google.com/drive/folders/1mnpWwsiN41F3RzRxqHXWnCiiUTuKMuKA?usp=drive_link',
@@ -487,7 +478,7 @@ const App: React.FC = () => {
       'sgk-summary': 'https://tomtat-baihoc.vercel.app/',
       'guess-proverb-game': 'https://game-cadao-tucngu.vercel.app/',
       'pdf-editor-nph': 'https://edit-pdf-nph.vercel.app/',
-      'ai-photo-editor': 'https://ai.studio/apps/9d201b53-df13-42cd-b68c-11175548c78d?fullscreenApplet=true',
+      'ai-photo-editor': 'https://flow.google.com/shared/tool/e6653bcf-34f2-4919-bf88-4fef42dbdb5a',
       'soan-cong-van-ke-hoach': 'https://soancongvan-kehoach.vercel.app/',
       'create-image-video-app': 'https://labs.google/fx/tools/flow/shared/tool/36ec89ea-8667-49f0-baaa-f514ec2024d7',
       'salary-calculator': 'https://tool-tinhluong.vercel.app/',
@@ -1375,7 +1366,6 @@ const App: React.FC = () => {
         onTrack={handleResourceClick}
       />
       <SlideAssistantModal isOpen={isSlideAssistantModalOpen} onClose={() => setIsSlideAssistantModalOpen(false)} onLogin={() => handleLoginAction('slide-assistant')} />
-      <DesignPictureModal isOpen={isDesignPictureModalOpen} onClose={() => setIsDesignPictureModalOpen(false)} onLogin={() => handleLoginAction('design-picture-studio')} />
       <HWSolverModal 
         isOpen={isHWSolverModalOpen} 
         onClose={() => setIsHWSolverModalOpen(false)} 

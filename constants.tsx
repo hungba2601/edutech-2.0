@@ -21,7 +21,6 @@ import {
   Volume2,
   FileText,
   MonitorPlay,
-  Shirt,
   Download,
   Table,
   Smartphone,
@@ -263,25 +262,6 @@ export const APP_CATEGORIES: Category[] = [
         icon: <RefreshCcw className="w-8 h-8" />,
         color: 'bg-pink-500',
         description: 'Làm mới những bức ảnh cũ, mờ nét trở nên sắc nét và sống động',
-        isFree: true
-      },
-      {
-        id: 'try-on-studio',
-        title: 'APP THAY TRANG PHỤC STUDIO',
-        icon: <Shirt className="w-8 h-8" />,
-        color: 'bg-pink-600',
-        description: 'Thử các loại trang phục, phong cách thời trang khác nhau bằng công nghệ AI Studio.',
-        isFree: true,
-        isNew: true
-      },
-      {
-        id: 'design-picture-studio',
-        title: 'DESIGN PICTURE STUDIO',
-        icon: <Sparkles className="w-8 h-8" />,
-        color: 'bg-indigo-600',
-        description: 'Thiết kế và sáng tạo hình ảnh chuyên nghiệp với công cụ AI Studio hiện đại.',
-        isNew: true,
-        isHot: true,
         isFree: true
       },
       {

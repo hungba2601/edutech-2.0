@@ -446,7 +446,7 @@ const App: React.FC = () => {
       'ai-stories': 'https://aistudio.google.com/apps/drive/1wjpd5h68bfsvnB7YpQEMvi5DLwzexgri?showPreview=true&showAssistant=true',
       'studio-ai': 'https://flow.google.com/shared/tool/32e02123-25a9-4908-b863-aa010837c7b7',
       'id-card-ai': 'https://flow.google.com/shared/tool/126ecbc5-7965-4c5a-806b-c020c009eb1f',
-      'photo-restoration': 'https://ai.studio/apps/drive/1GDgLuVWOfgQjyKA4aqZHg6FvEUJ-0ezK?fullscreenApplet=true',
+      'photo-restoration': 'https://flow.google.com/shared/tool/fda3b33d-322e-4c93-9ac1-5ed23502b5e8',
       'image-to-excel': 'https://imagetoexcel-nph.vercel.app/',
       'crypto-prediction': 'https://dudoancrypto.vercel.app/',
       'skkn-ai': 'https://skkn-nph.vercel.app/',

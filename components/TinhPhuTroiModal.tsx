@@ -9,6 +9,7 @@ import {
   ClipboardList,
   Users,
   BarChart3,
+  PlayCircle,
 } from 'lucide-react';
 
 interface TinhPhuTroiModalProps {
@@ -190,33 +191,57 @@ export const TinhPhuTroiModal: React.FC<TinhPhuTroiModalProps> = ({
         </div>
 
         {/* Footer */}
-        <div className="p-6 sm:p-8 border-t border-slate-100 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/50 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex flex-col text-center sm:text-left">
-            <span className="text-slate-400 dark:text-slate-500 text-[10px] uppercase font-bold tracking-widest mb-0.5">
-              Trạng thái
-            </span>
-            <div className="flex items-center justify-center sm:justify-start space-x-2">
-              <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
-              <span className="text-emerald-700 dark:text-emerald-400 text-xs font-bold uppercase tracking-wide">
-                Sẵn sàng sử dụng
-              </span>
-            </div>
+        <div className="p-6 sm:p-8 border-t border-slate-100 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/50 flex flex-col gap-4">
+          {/* Video hướng dẫn */}
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+            <a
+              href="https://youtu.be/EMTAmGJ5-EI"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-1 px-4 py-2.5 bg-red-600 hover:bg-red-700 text-white rounded-xl font-bold shadow-md hover:shadow-lg transition-all hover:-translate-y-0.5 active:scale-95 flex items-center justify-center space-x-2 uppercase tracking-wide text-xs"
+            >
+              <PlayCircle size={16} />
+              <span>Xem Video HD (Giáo viên)</span>
+            </a>
+            <a
+              href="https://youtu.be/SSrWRLlw0Yc?si=FJ_OmutWlXW8NeBX"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-1 px-4 py-2.5 bg-amber-600 hover:bg-amber-700 text-white rounded-xl font-bold shadow-md hover:shadow-lg transition-all hover:-translate-y-0.5 active:scale-95 flex items-center justify-center space-x-2 uppercase tracking-wide text-xs"
+            >
+              <PlayCircle size={16} />
+              <span>Xem Video HD (Admin)</span>
+            </a>
           </div>
 
-          <div className="flex items-center flex-wrap gap-2.5 sm:gap-3 w-full sm:w-auto">
-            <button
-              onClick={onClose}
-              className="flex-1 sm:flex-none px-5 py-3 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-bold transition-all"
-            >
-              Đóng
-            </button>
-            <button
-              onClick={onLogin}
-              className="flex-1 sm:flex-none px-8 py-3.5 bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 hover:from-blue-700 hover:to-teal-700 text-white font-black rounded-xl shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 transition-all hover:-translate-y-0.5 active:scale-95 flex items-center justify-center space-x-2 uppercase tracking-wide text-sm group"
-            >
-              <span>ĐĂNG NHẬP APP</span>
-              <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
-            </button>
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="flex flex-col text-center sm:text-left">
+              <span className="text-slate-400 dark:text-slate-500 text-[10px] uppercase font-bold tracking-widest mb-0.5">
+                Trạng thái
+              </span>
+              <div className="flex items-center justify-center sm:justify-start space-x-2">
+                <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
+                <span className="text-emerald-700 dark:text-emerald-400 text-xs font-bold uppercase tracking-wide">
+                  Sẵn sàng sử dụng
+                </span>
+              </div>
+            </div>
+
+            <div className="flex items-center flex-wrap gap-2.5 sm:gap-3 w-full sm:w-auto">
+              <button
+                onClick={onClose}
+                className="flex-1 sm:flex-none px-5 py-3 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-bold transition-all"
+              >
+                Đóng
+              </button>
+              <button
+                onClick={onLogin}
+                className="flex-1 sm:flex-none px-8 py-3.5 bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 hover:from-blue-700 hover:to-teal-700 text-white font-black rounded-xl shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 transition-all hover:-translate-y-0.5 active:scale-95 flex items-center justify-center space-x-2 uppercase tracking-wide text-sm group"
+              >
+                <span>ĐĂNG NHẬP APP</span>
+                <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
+              </button>
+            </div>
           </div>
         </div>
       </div>

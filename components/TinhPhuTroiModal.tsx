@@ -195,7 +195,7 @@ export const TinhPhuTroiModal: React.FC<TinhPhuTroiModalProps> = ({
           {/* Video hướng dẫn */}
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
             <a
-              href="https://youtu.be/EMTAmGJ5-EI"
+              href="https://youtu.be/sx5YVB5u1qw"
               target="_blank"
               rel="noopener noreferrer"
               className="flex-1 px-4 py-2.5 bg-red-600 hover:bg-red-700 text-white rounded-xl font-bold shadow-md hover:shadow-lg transition-all hover:-translate-y-0.5 active:scale-95 flex items-center justify-center space-x-2 uppercase tracking-wide text-xs"

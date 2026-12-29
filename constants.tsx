@@ -528,6 +528,17 @@ export const APP_CATEGORIES: Category[] = [
         buttonLabel: 'Đăng nhập',
         secondaryLabel: 'Hướng dẫn',
         videoUrl: 'https://youtu.be/hggu_SFcNxs'
+      },
+      {
+        id: 'pdf-to-word',
+        title: 'CHUYỂN ĐỔI PDF SANG WORD',
+        icon: <FileText className="w-8 h-8" />,
+        color: 'bg-sky-600',
+        description: 'Chuyển PDF / Ảnh sang Word giữ nguyên định dạng, ảnh.',
+        isNew: true,
+        isFree: true,
+        buttonLabel: 'Đăng nhập',
+        secondaryLabel: 'Hướng dẫn'
       }
     ]
   },

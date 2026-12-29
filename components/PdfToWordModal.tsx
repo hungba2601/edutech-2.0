@@ -7,7 +7,7 @@ import {
   ArrowRight,
   CheckCircle2,
   Layout,
-  Zap,
+  Sigma,
 } from 'lucide-react';
 
 interface PdfToWordModalProps {
@@ -46,11 +46,11 @@ export const PdfToWordModal: React.FC<PdfToWordModalProps> = ({
         'Tự động trích xuất và chèn lại hình ảnh đúng vị trí trong trang Word, không bị mất hay xô lệch ảnh.',
     },
     {
-      icon: <Zap className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />,
+      icon: <Sigma className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />,
       bg: 'bg-emerald-100 dark:bg-emerald-900/30',
-      title: 'Miễn Phí & Xử Lý Nhanh',
+      title: 'Giữ Nguyên Công Thức Toán Học',
       description:
-        'Hoạt động trực tuyến ngay trên trình duyệt, không cần cài đặt phần mềm nặng máy, sử dụng hoàn toàn miễn phí.',
+        'Nhận diện và bảo toàn chính xác các công thức toán học, ký hiệu chuyên ngành khi chuyển sang Word (.docx).',
     },
   ];
 
@@ -68,7 +68,7 @@ export const PdfToWordModal: React.FC<PdfToWordModalProps> = ({
     {
       step: '03',
       title: 'Xử lý chuyển đổi',
-      desc: 'Hệ thống tự động trích xuất nội dung, giữ nguyên định dạng và hình ảnh gốc.',
+      desc: 'Hệ thống tự động trích xuất nội dung, giữ nguyên định dạng gốc, hình ảnh và công thức toán học.',
     },
     {
       step: '04',
@@ -107,7 +107,7 @@ export const PdfToWordModal: React.FC<PdfToWordModalProps> = ({
                   FREE
                 </span>
                 <span className="bg-sky-300 text-slate-950 text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase shadow-sm tracking-wider">
-                  GIỮ NGUYÊN ĐỊNH DẠNG & ẢNH
+                  GIỮ NGUYÊN ĐỊNH DẠNG • ẢNH • CÔNG THỨC TOÁN
                 </span>
               </div>
             </div>
@@ -130,7 +130,7 @@ export const PdfToWordModal: React.FC<PdfToWordModalProps> = ({
               <span className="text-sm sm:text-base">Giới Thiệu Tiện Ích Chuyển Đổi PDF / Ảnh Sang Word</span>
             </div>
             <p className="text-slate-700 dark:text-slate-200 text-xs sm:text-sm leading-relaxed text-justify font-medium">
-              Tiện ích giúp thầy cô và người dùng chuyển đổi nhanh các file <strong>PDF hoặc Hình ảnh</strong> sang tài liệu <strong>Word (.docx)</strong> để dễ dàng chỉnh sửa nội dung, đồng thời <strong>giữ nguyên định dạng, bố cục và hình ảnh</strong> như bản gốc.
+              Tiện ích giúp thầy cô và người dùng chuyển file <strong>PDF hoặc Hình ảnh</strong> sang tài liệu <strong>Word (.docx)</strong> nhanh chóng, đồng thời <strong>giữ nguyên định dạng gốc, giữ nguyên hình ảnh và công thức toán học</strong> để dễ dàng chỉnh sửa ngay.
             </p>
           </div>
 

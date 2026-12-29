@@ -534,7 +534,7 @@ export const APP_CATEGORIES: Category[] = [
         title: 'CHUYỂN ĐỔI PDF SANG WORD',
         icon: <FileText className="w-8 h-8" />,
         color: 'bg-sky-600',
-        description: 'Chuyển PDF / Ảnh sang Word giữ nguyên định dạng, ảnh.',
+        description: 'CHUYỂN FILE PDF SANG WORD GIỮ NGUYÊN ĐỊNH DẠNG GỐC, GIỮ NGUYÊN HÌNH ẢNH, CÔNG THỨC TOÁN HỌC.',
         isNew: true,
         isFree: true,
         buttonLabel: 'Đăng nhập',

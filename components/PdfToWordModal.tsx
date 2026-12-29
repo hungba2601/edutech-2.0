@@ -58,7 +58,7 @@ export const PdfToWordModal: React.FC<PdfToWordModalProps> = ({
     {
       step: '01',
       title: 'Đăng nhập ứng dụng',
-      desc: "Bấm nút 'ĐĂNG NHẬP APP' bên dưới để mở công cụ tại pdf2word.vercel.app.",
+      desc: "Bấm nút 'ĐĂNG NHẬP APP' bên dưới để mở công cụ tại pdf-to-word2.vercel.app.",
     },
     {
       step: '02',

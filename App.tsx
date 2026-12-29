@@ -500,7 +500,7 @@ const App: React.FC = () => {
       'tao-mau-excel-kpi': 'https://kpi-nph.vercel.app/',
       'online-exam-system': 'https://edutest-nph.vercel.app/',
       'tinh-phu-troi-tt99': 'https://tinhphutroi.vercel.app/',
-      'pdf-to-word': 'https://pdf2word.vercel.app/'
+      'pdf-to-word': 'https://pdf-to-word2.vercel.app/'
     };
 
     if (links[id]) {

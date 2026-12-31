@@ -60,6 +60,7 @@ import { ExcelKPIModal } from './components/ExcelKPIModal';
 import { OnlineExamModal } from './components/OnlineExamModal';
 import { TinhPhuTroiModal } from './components/TinhPhuTroiModal';
 import { PdfToWordModal } from './components/PdfToWordModal';
+import { TkNhapNhanXetModal } from './components/TkNhapNhanXetModal';
 
 import { NotificationModal } from './components/NotificationModal';
 import { BackgroundMusic } from './components/BackgroundMusic';
@@ -210,6 +211,7 @@ const App: React.FC = () => {
   const [isOnlineExamModalOpen, setIsOnlineExamModalOpen] = useState(false);
   const [isTinhPhuTroiModalOpen, setIsTinhPhuTroiModalOpen] = useState(false);
   const [isPdfToWordModalOpen, setIsPdfToWordModalOpen] = useState(false);
+  const [isTkNhapNhanXetModalOpen, setIsTkNhapNhanXetModalOpen] = useState(false);
 
   const [isNotificationModalOpen, setIsNotificationModalOpen] = useState(false);
   const [notificationText, setNotificationText] = useState("");
@@ -314,6 +316,7 @@ const App: React.FC = () => {
     setIsOnlineExamModalOpen(false);
     setIsTinhPhuTroiModalOpen(false);
     setIsPdfToWordModalOpen(false);
+    setIsTkNhapNhanXetModalOpen(false);
 
     setIsNotificationModalOpen(false);
   };
@@ -440,6 +443,8 @@ const App: React.FC = () => {
       setIsTinhPhuTroiModalOpen(true);
     } else if (id === 'pdf-to-word') {
       setIsPdfToWordModalOpen(true);
+    } else if (id === 'tk-nhap-nhan-xet') {
+      setIsTkNhapNhanXetModalOpen(true);
     }
   };
 
@@ -500,7 +505,8 @@ const App: React.FC = () => {
       'tao-mau-excel-kpi': 'https://kpi-nph.vercel.app/',
       'online-exam-system': 'https://edutest-nph.vercel.app/',
       'tinh-phu-troi-tt99': 'https://tinhphutroi.vercel.app/',
-      'pdf-to-word': 'https://pdf-to-word2.vercel.app/'
+      'pdf-to-word': 'https://pdf-to-word2.vercel.app/',
+      'tk-nhap-nhan-xet': 'https://tk-nhap-nhan-xet.vercel.app/'
     };
 
     if (links[id]) {
@@ -1572,6 +1578,11 @@ const App: React.FC = () => {
         isOpen={isPdfToWordModalOpen}
         onClose={() => setIsPdfToWordModalOpen(false)}
         onLogin={() => handleLoginAction('pdf-to-word')}
+      />
+      <TkNhapNhanXetModal
+        isOpen={isTkNhapNhanXetModalOpen}
+        onClose={() => setIsTkNhapNhanXetModalOpen(false)}
+        onLogin={() => handleLoginAction('tk-nhap-nhan-xet')}
       />
 
       <NotificationModal

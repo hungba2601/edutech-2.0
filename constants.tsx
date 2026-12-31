@@ -33,7 +33,8 @@ import {
   Code,
   CalendarDays,
   ClipboardCheck,
-  Calculator
+  Calculator,
+  BarChart3
 } from 'lucide-react';
 import { Category } from './types';
 
@@ -535,6 +536,17 @@ export const APP_CATEGORIES: Category[] = [
         icon: <FileText className="w-8 h-8" />,
         color: 'bg-sky-600',
         description: 'CHUYỂN FILE PDF SANG WORD GIỮ NGUYÊN ĐỊNH DẠNG GỐC, GIỮ NGUYÊN HÌNH ẢNH, CÔNG THỨC TOÁN HỌC.',
+        isNew: true,
+        isFree: true,
+        buttonLabel: 'Đăng nhập',
+        secondaryLabel: 'Hướng dẫn'
+      },
+      {
+        id: 'tk-nhap-nhan-xet',
+        title: 'TOOL THỐNG KÊ NHẬP NHẬN XÉT MÔN HỌC',
+        icon: <BarChart3 className="w-8 h-8" />,
+        color: 'bg-blue-600',
+        description: 'THỐNG KÊ NHẬP NHẬN XÉT MÔN HỌC CỦA GIÁO VIÊN CÁC LỚP TRÊN Qi.',
         isNew: true,
         isFree: true,
         buttonLabel: 'Đăng nhập',

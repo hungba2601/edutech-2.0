@@ -550,7 +550,8 @@ export const APP_CATEGORIES: Category[] = [
         isNew: true,
         isFree: true,
         buttonLabel: 'Đăng nhập',
-        secondaryLabel: 'Hướng dẫn'
+        secondaryLabel: 'Hướng dẫn',
+        videoUrl: 'https://youtu.be/Xsh2nOOKeX4'
       }
     ]
   },

@@ -1583,6 +1583,7 @@ const App: React.FC = () => {
         isOpen={isTkNhapNhanXetModalOpen}
         onClose={() => setIsTkNhapNhanXetModalOpen(false)}
         onLogin={() => handleLoginAction('tk-nhap-nhan-xet')}
+        videoUrl={getVideoUrl('tk-nhap-nhan-xet')}
       />
 
       <NotificationModal

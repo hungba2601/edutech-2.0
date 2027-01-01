@@ -512,7 +512,7 @@ const App: React.FC = () => {
       'tinh-phu-troi-tt99': 'https://tinhphutroi.vercel.app/',
       'pdf-to-word': 'https://pdf-to-word2.vercel.app/',
       'tk-nhap-nhan-xet': 'https://tk-nhap-nhan-xet.vercel.app/',
-      'auto-binh-dan-hoc-vu-so': 'https://drive.google.com/drive/folders/1GKDlVyTQbwo50-Zjtv763skuwk3KtD3W?usp=sharing'
+      'auto-binh-dan-hoc-vu-so': 'https://drive.google.com/drive/folders/1ZwUD8Qx5TQniX0WX7UOBK3U8F_4PyNa4?usp=sharing'
     };
 
     if (links[id]) {
@@ -549,16 +549,6 @@ const App: React.FC = () => {
             referrerPolicy="no-referrer"
           />
         </div>
-        {/* Admin Lock Button */}
-        <button
-          onClick={() => { setLockPassword(''); setLockError(false); setIsLockDialogOpen(true); }}
-          title="Admin"
-          className={`mt-1.5 w-full flex items-center justify-center p-1 rounded-lg shadow border transition-all hover:scale-110 active:scale-95 ${
-            isDarkMode ? 'bg-slate-800 border-slate-600 text-slate-400 hover:text-yellow-400' : 'bg-white border-slate-200 text-slate-400 hover:text-amber-600'
-          }`}
-        >
-          <Lock className="w-3.5 h-3.5" />
-        </button>
       </div>
 
       {/* Lock / Password Dialog */}
@@ -1354,11 +1344,21 @@ const App: React.FC = () => {
         </div>
       </main>
 
-      <footer className={`backdrop-blur-md border-t py-8 sm:py-12 transition-colors duration-300 ${isDarkMode ? 'bg-slate-900/80 border-slate-800' : 'bg-white/80 border-green-100'}`}>
+      <footer className={`relative backdrop-blur-md border-t py-8 sm:py-12 transition-colors duration-300 ${isDarkMode ? 'bg-slate-900/80 border-slate-800' : 'bg-white/80 border-green-100'}`}>
         <div className="max-w-7xl mx-auto px-6 text-center space-y-2 sm:space-y-3">
           <p className={`font-bold text-lg sm:text-xl font-outfit transition-colors ${isDarkMode ? 'text-emerald-400' : 'text-emerald-900'}`}>Made by Nguyễn Phi Hùng</p>
           <p className={`font-bold text-sm sm:text-lg transition-colors ${isDarkMode ? 'text-white' : 'text-black'}`}>Mọi chi tiết xin liên hệ Zalo 0938750424</p>
         </div>
+        {/* Admin Lock Button (subtle at bottom-right corner) */}
+        <button
+          onClick={() => { setLockPassword(''); setLockError(false); setIsLockDialogOpen(true); }}
+          aria-label="Admin"
+          className={`absolute bottom-2 right-3 p-1.5 rounded-full opacity-15 hover:opacity-60 transition-opacity ${
+            isDarkMode ? 'text-slate-400' : 'text-slate-500'
+          }`}
+        >
+          <Lock className="w-3 h-3" />
+        </button>
       </footer>
 
       <WelcomeModal isOpen={isWelcomeModalOpen} onClose={() => setIsWelcomeModalOpen(false)} onLogin={() => handleLoginAction('kh-digital')} videoUrl={getVideoUrl('kh-digital')} />

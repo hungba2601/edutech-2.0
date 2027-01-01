@@ -61,6 +61,7 @@ import { OnlineExamModal } from './components/OnlineExamModal';
 import { TinhPhuTroiModal } from './components/TinhPhuTroiModal';
 import { PdfToWordModal } from './components/PdfToWordModal';
 import { TkNhapNhanXetModal } from './components/TkNhapNhanXetModal';
+import { BinhDanHocVuSoModal } from './components/BinhDanHocVuSoModal';
 
 import { NotificationModal } from './components/NotificationModal';
 import { BackgroundMusic } from './components/BackgroundMusic';
@@ -212,6 +213,7 @@ const App: React.FC = () => {
   const [isTinhPhuTroiModalOpen, setIsTinhPhuTroiModalOpen] = useState(false);
   const [isPdfToWordModalOpen, setIsPdfToWordModalOpen] = useState(false);
   const [isTkNhapNhanXetModalOpen, setIsTkNhapNhanXetModalOpen] = useState(false);
+  const [isBinhDanHocVuSoModalOpen, setIsBinhDanHocVuSoModalOpen] = useState(false);
 
   const [isNotificationModalOpen, setIsNotificationModalOpen] = useState(false);
   const [notificationText, setNotificationText] = useState("");
@@ -317,6 +319,7 @@ const App: React.FC = () => {
     setIsTinhPhuTroiModalOpen(false);
     setIsPdfToWordModalOpen(false);
     setIsTkNhapNhanXetModalOpen(false);
+    setIsBinhDanHocVuSoModalOpen(false);
 
     setIsNotificationModalOpen(false);
   };
@@ -445,6 +448,8 @@ const App: React.FC = () => {
       setIsPdfToWordModalOpen(true);
     } else if (id === 'tk-nhap-nhan-xet') {
       setIsTkNhapNhanXetModalOpen(true);
+    } else if (id === 'auto-binh-dan-hoc-vu-so') {
+      setIsBinhDanHocVuSoModalOpen(true);
     }
   };
 
@@ -506,7 +511,8 @@ const App: React.FC = () => {
       'online-exam-system': 'https://edutest-nph.vercel.app/',
       'tinh-phu-troi-tt99': 'https://tinhphutroi.vercel.app/',
       'pdf-to-word': 'https://pdf-to-word2.vercel.app/',
-      'tk-nhap-nhan-xet': 'https://tk-nhap-nhan-xet.vercel.app/'
+      'tk-nhap-nhan-xet': 'https://tk-nhap-nhan-xet.vercel.app/',
+      'auto-binh-dan-hoc-vu-so': 'https://drive.google.com/drive/folders/1GKDlVyTQbwo50-Zjtv763skuwk3KtD3W?usp=sharing'
     };
 
     if (links[id]) {
@@ -1584,6 +1590,11 @@ const App: React.FC = () => {
         onClose={() => setIsTkNhapNhanXetModalOpen(false)}
         onLogin={() => handleLoginAction('tk-nhap-nhan-xet')}
         videoUrl={getVideoUrl('tk-nhap-nhan-xet')}
+      />
+      <BinhDanHocVuSoModal
+        isOpen={isBinhDanHocVuSoModalOpen}
+        onClose={() => setIsBinhDanHocVuSoModalOpen(false)}
+        onDownload={() => handleLoginAction('auto-binh-dan-hoc-vu-so')}
       />
 
       <NotificationModal

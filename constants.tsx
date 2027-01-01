@@ -552,6 +552,16 @@ export const APP_CATEGORIES: Category[] = [
         buttonLabel: 'Đăng nhập',
         secondaryLabel: 'Hướng dẫn',
         videoUrl: 'https://youtu.be/Xsh2nOOKeX4'
+      },
+      {
+        id: 'auto-binh-dan-hoc-vu-so',
+        title: 'TIỆN ÍCH TỰ ĐỘNG HỌC BÌNH DÂN HỌC VỤ SỐ',
+        icon: <Zap className="w-8 h-8" />,
+        color: 'bg-emerald-600',
+        description: 'Tiện ích tự động học, xem video tự động tốc độ 1.5x, tự động lật xem trang tài liệu PDF trong khóa học, khi xem video hiện câu hỏi tự động trả lời và gửi, tự động giải tất cả các câu hỏi trong khi học và cả bài cuối khóa rồi gửi. Chỉ cần nhấn nút BẮT ĐẦU HỌC và đi làm việc khác, lát quay lại xem kết quả cuối cùng.',
+        isNew: true,
+        buttonLabel: 'Tải tiện ích',
+        secondaryLabel: 'Hướng dẫn'
       }
     ]
   },

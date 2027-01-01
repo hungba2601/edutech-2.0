@@ -209,43 +209,43 @@ export const TkNhapNhanXetModal: React.FC<TkNhapNhanXetModalProps> = ({
         </div>
 
         {/* Footer */}
-        <div className="p-6 sm:p-8 border-t border-slate-100 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/50 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex flex-col text-center sm:text-left">
+        <div className="p-5 sm:p-6 border-t border-slate-100 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/50 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <div className="flex flex-col text-center sm:text-left shrink-0">
             <span className="text-slate-400 dark:text-slate-500 text-[10px] uppercase font-bold tracking-widest mb-0.5">
               Trạng thái
             </span>
             <div className="flex items-center justify-center sm:justify-start space-x-2">
-              <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
-              <span className="text-emerald-700 dark:text-emerald-400 text-xs font-bold uppercase tracking-wide">
+              <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse shrink-0"></div>
+              <span className="text-emerald-700 dark:text-emerald-400 text-xs font-bold uppercase tracking-wide whitespace-nowrap">
                 Miễn phí & Sẵn sàng
               </span>
             </div>
           </div>
 
-          <div className="flex items-center flex-wrap gap-2.5 sm:gap-3 w-full sm:w-auto">
+          <div className="flex items-center justify-center sm:justify-end flex-nowrap gap-2 w-full sm:w-auto">
             {videoUrl && (
               <a
                 href={videoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 sm:flex-none px-4 py-3 bg-red-600 hover:bg-red-700 text-white rounded-xl font-bold shadow-md hover:shadow-lg transition-all hover:-translate-y-0.5 active:scale-95 flex items-center justify-center space-x-2 uppercase tracking-wide text-xs sm:text-sm"
+                className="px-3.5 py-2.5 bg-red-600 hover:bg-red-700 text-white rounded-xl font-bold shadow-md hover:shadow-lg transition-all hover:-translate-y-0.5 active:scale-95 flex items-center justify-center space-x-1.5 uppercase tracking-wide text-xs whitespace-nowrap"
               >
-                <PlayCircle size={17} />
+                <PlayCircle size={15} className="shrink-0" />
                 <span>XEM VIDEO HD</span>
               </a>
             )}
             <button
               onClick={onClose}
-              className="flex-1 sm:flex-none px-5 py-3 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-bold transition-all"
+              className="px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs sm:text-sm font-bold transition-all whitespace-nowrap"
             >
               Đóng
             </button>
             <button
               onClick={onLogin}
-              className="flex-1 sm:flex-none px-8 py-3.5 bg-gradient-to-r from-blue-600 via-sky-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700 text-white font-black rounded-xl shadow-lg shadow-sky-500/25 hover:shadow-sky-500/40 transition-all hover:-translate-y-0.5 active:scale-95 flex items-center justify-center space-x-2 uppercase tracking-wide text-sm group"
+              className="px-5 py-2.5 bg-gradient-to-r from-blue-600 via-sky-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700 text-white font-black rounded-xl shadow-lg shadow-sky-500/25 hover:shadow-sky-500/40 transition-all hover:-translate-y-0.5 active:scale-95 flex items-center justify-center space-x-1.5 uppercase tracking-wide text-xs sm:text-sm whitespace-nowrap group"
             >
               <span>ĐĂNG NHẬP APP</span>
-              <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
+              <ArrowRight size={16} className="shrink-0 group-hover:translate-x-1 transition-transform" />
             </button>
           </div>
         </div>
